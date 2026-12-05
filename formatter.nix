@@ -9,6 +9,10 @@ pkgs.treefmt.withConfig {
 
   settings = {
     on-unmatched = "info";
+    # With --stdin, treefmt skips git/jj root detection and falls back to the
+    # config file's directory, which is in /nix/store.
+    # https://github.com/numtide/treefmt/issues/733
+    tree-root-file = "flake.nix";
 
     formatter.nixfmt = {
       command = "nixfmt";
