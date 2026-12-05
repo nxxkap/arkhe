@@ -1,0 +1,17 @@
+{ flake, ... }:
+{
+  imports = with flake.darwinModules; [
+    nix
+    shell
+  ];
+
+  nixpkgs.hostPlatform = "aarch64-darwin";
+
+  system.primaryUser = "nxxkap";
+  # blueprint does not set this, and Home Manager derives homeDirectory from it.
+  users.users.nxxkap.home = "/Users/nxxkap";
+
+  home-manager.backupFileExtension = "hm-backup";
+
+  system.stateVersion = 7;
+}
