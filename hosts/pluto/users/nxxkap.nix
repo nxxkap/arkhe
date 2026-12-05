@@ -10,6 +10,7 @@ in
     nix
     git
     jujutsu
+    gh
   ];
 
   programs.git.settings.user = user;
