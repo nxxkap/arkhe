@@ -6,6 +6,7 @@
     appearance
     keyboard
     trackpad
+    mouse
   ];
 
   nixpkgs.hostPlatform = "aarch64-darwin";
