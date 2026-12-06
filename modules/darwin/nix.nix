@@ -1,6 +1,7 @@
 { pkgs, ... }:
 {
   nix.package = pkgs.lixPackageSets.stable.lix;
+  nix.channel.enable = false;
 
   nix.settings = {
     experimental-features = [
