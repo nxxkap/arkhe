@@ -13,6 +13,8 @@
     home-manager.url = "github:nix-community/home-manager";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
+    nix-homebrew.url = "github:zhaofengli/nix-homebrew";
+
     # No nixpkgs follows: helix.cachix.org only has builds against its own lock.
     helix.url = "github:helix-editor/helix";
   };

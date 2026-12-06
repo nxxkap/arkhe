@@ -11,6 +11,7 @@
     finder
     screenshot
     helix
+    homebrew
   ];
 
   nixpkgs.hostPlatform = "aarch64-darwin";
