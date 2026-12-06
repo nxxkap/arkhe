@@ -15,6 +15,7 @@ in
     zsh
     ripgrep
     fd
+    fzf
   ];
 
   programs.git.settings.user = user;
