@@ -11,6 +11,7 @@ in
     git
     jujutsu
     gh
+    helix
   ];
 
   programs.git.settings.user = user;

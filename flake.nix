@@ -12,6 +12,9 @@
 
     home-manager.url = "github:nix-community/home-manager";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
+
+    # No nixpkgs follows: helix.cachix.org only has builds against its own lock.
+    helix.url = "github:helix-editor/helix";
   };
 
   outputs =
