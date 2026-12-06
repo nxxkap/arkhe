@@ -13,6 +13,7 @@ in
     gh
     helix
     zsh
+    ripgrep
   ];
 
   programs.git.settings.user = user;
