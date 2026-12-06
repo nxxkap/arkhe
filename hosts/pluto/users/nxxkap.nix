@@ -12,6 +12,7 @@ in
     jujutsu
     gh
     helix
+    zsh
   ];
 
   programs.git.settings.user = user;
