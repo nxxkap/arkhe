@@ -3,6 +3,7 @@
   imports = with flake.darwinModules; [
     nix
     shell
+    appearance
   ];
 
   nixpkgs.hostPlatform = "aarch64-darwin";
