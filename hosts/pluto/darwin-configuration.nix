@@ -2,7 +2,7 @@
 {
   imports = with flake.darwinModules; [
     nix
-    shell
+    zsh
     appearance
     keyboard
     trackpad
