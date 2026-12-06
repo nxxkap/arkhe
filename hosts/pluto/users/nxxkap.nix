@@ -19,6 +19,7 @@ in
     zoxide
     bat
     eza
+    jq
   ];
 
   programs.git.settings.user = user;
