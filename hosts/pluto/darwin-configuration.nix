@@ -10,6 +10,7 @@
     dock
     finder
     screenshot
+    helix
   ];
 
   nixpkgs.hostPlatform = "aarch64-darwin";
