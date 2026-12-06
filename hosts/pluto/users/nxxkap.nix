@@ -18,6 +18,7 @@ in
     fzf
     zoxide
     bat
+    eza
   ];
 
   programs.git.settings.user = user;
