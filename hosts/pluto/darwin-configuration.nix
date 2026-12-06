@@ -13,6 +13,7 @@
     helix
     homebrew
     rex
+    kanata
   ];
 
   nixpkgs.hostPlatform = "aarch64-darwin";

@@ -1,0 +1,6 @@
+;; https://github.com/jtroo/kanata/blob/main/docs/config.adoc
+;; Keys not listed in defsrc pass through unchanged.
+
+(defsrc)
+
+(deflayer base)
