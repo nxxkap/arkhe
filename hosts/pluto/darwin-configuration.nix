@@ -5,6 +5,7 @@
     shell
     appearance
     keyboard
+    trackpad
   ];
 
   nixpkgs.hostPlatform = "aarch64-darwin";
