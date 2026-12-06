@@ -12,6 +12,7 @@
     screenshot
     helix
     homebrew
+    rex
   ];
 
   nixpkgs.hostPlatform = "aarch64-darwin";
