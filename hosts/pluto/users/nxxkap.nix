@@ -16,6 +16,7 @@ in
     ripgrep
     fd
     fzf
+    zoxide
   ];
 
   programs.git.settings.user = user;
