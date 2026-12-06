@@ -9,6 +9,7 @@
     mouse
     dock
     finder
+    screenshot
   ];
 
   nixpkgs.hostPlatform = "aarch64-darwin";
