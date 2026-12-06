@@ -14,6 +14,7 @@ in
     helix
     zsh
     ripgrep
+    fd
   ];
 
   programs.git.settings.user = user;
