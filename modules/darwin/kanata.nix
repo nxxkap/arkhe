@@ -61,6 +61,11 @@ let
       launchctl kickstart -k system/${config.launchd.daemons.kanata.serviceConfig.Label} 2>/dev/null || true
     '';
   };
+
+  restartKanata = pkgs.runCommandCC "kanata-restart" { meta.mainProgram = "kanata-restart"; } ''
+    mkdir -p $out/bin
+    $CC -Wall -Werror -o $out/bin/kanata-restart ${./kanata-restart.c}
+  '';
 in
 {
   environment.systemPackages = [ pkgs.kanata ];
@@ -108,5 +113,30 @@ in
       # second.
       StandardErrorPath = "/var/log/kanata.log";
     };
+  };
+
+  # kanata seizes only the keyboards there when it starts, which leaves out those
+  # that connect later, such as a Bluetooth keyboard after boot.
+  launchd.daemons.kanata-restart.serviceConfig = {
+    ProgramArguments = [
+      (lib.getExe restartKanata)
+      "system/${config.launchd.daemons.kanata.serviceConfig.Label}"
+    ];
+    # By transport, which leaves out the built-in keyboard, there when kanata
+    # starts, and Karabiner's virtual keyboard.
+    LaunchEvents."com.apple.iokit.matching" =
+      lib.genAttrs
+        [
+          "USB"
+          "Bluetooth"
+          "Bluetooth Low Energy"
+        ]
+        (transport: {
+          IOProviderClass = "IOHIDDevice";
+          DeviceUsagePage = 1;
+          DeviceUsage = 6;
+          IOPropertyMatch.Transport = transport;
+          IOMatchLaunchStream = true;
+        });
   };
 }
