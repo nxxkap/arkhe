@@ -17,6 +17,7 @@
     kanata
     proton-mail
     proton-pass
+    proton-vpn
   ];
 
   nixpkgs.hostPlatform = "aarch64-darwin";
