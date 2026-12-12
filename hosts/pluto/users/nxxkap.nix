@@ -20,6 +20,7 @@ in
     bat
     eza
     jq
+    keybindings
   ];
 
   programs.git.settings.user = user;
