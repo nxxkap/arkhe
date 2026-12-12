@@ -16,6 +16,7 @@
     rex
     kanata
     proton-mail
+    proton-pass
   ];
 
   nixpkgs.hostPlatform = "aarch64-darwin";
