@@ -1,6 +1,13 @@
 ;; https://github.com/jtroo/kanata/blob/main/docs/config.adoc
-;; Keys not listed in defsrc pass through unchanged.
+
+(defcfg
+  process-unmapped-keys yes
+)
 
 (defsrc)
 
-(deflayer base)
+(deflayermap (base)
+  caps lctl
+  lmet (tap-hold-press 200 200 eisu lmet)
+  rmet (tap-hold-press 200 200 kana rmet)
+)
