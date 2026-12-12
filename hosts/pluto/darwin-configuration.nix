@@ -20,6 +20,7 @@
     proton-vpn
     zen
     figma
+    slack
   ];
 
   nixpkgs.hostPlatform = "aarch64-darwin";
