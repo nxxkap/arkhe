@@ -19,6 +19,7 @@
     proton-pass
     proton-vpn
     zen
+    figma
   ];
 
   nixpkgs.hostPlatform = "aarch64-darwin";
