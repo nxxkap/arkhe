@@ -1,10 +1,14 @@
 { lib, ... }:
 let
-  # "Select the previous input source" (⌃Space) and "Select next source in Input
-  # menu" (⌃⌥Space) in System Settings, by id and modifier flags.
-  inputSourceShortcuts = {
+  # System Settings shortcuts on Space to turn off, by id and modifier flags.
+  disabledSpaceShortcuts = {
+    # "Select the previous input source" (⌃Space) and "Select next source in
+    # Input menu" (⌃⌥Space): tapping ⌘ switches input sources (darwin/kanata),
+    # and macOS would take these keys before apps see them.
     "60" = 262144;
     "61" = 786432;
+    # "Show Finder search window" (⌥⌘Space).
+    "65" = 1572864;
   };
 in
 {
@@ -29,9 +33,7 @@ in
     };
   };
 
-  # Tapping ⌘ switches input sources (darwin/kanata), and macOS would take these
-  # keys before apps see them.
-  home.activation.disableInputSourceShortcuts = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
+  home.activation.disableSpaceShortcuts = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
     ${lib.concatStrings (
       lib.mapAttrsToList (id: modifiers: ''
         run /usr/bin/defaults write com.apple.symbolichotkeys AppleSymbolicHotKeys -dict-add ${id} ${
@@ -49,7 +51,7 @@ in
             }
           )
         }
-      '') inputSourceShortcuts
+      '') disabledSpaceShortcuts
     )}
     run /System/Library/PrivateFrameworks/SystemAdministration.framework/Resources/activateSettings -u
   '';
