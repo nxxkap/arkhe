@@ -10,4 +10,24 @@
   caps lctl
   lmet (tap-hold-press 200 200 eisu lmet)
   rmet (tap-hold-press 200 200 kana rmet)
+
+  ;; kanata re-emits the F-row through Karabiner's virtual keyboard, which
+  ;; macOS does not treat as an Apple keyboard, so the keys arrive as plain
+  ;; F1-F12.
+  ;; https://github.com/jtroo/kanata/issues/975
+  ;;
+  ;; The actions are the MacBook Pro's top row; holding fn still sends the
+  ;; F-key, as without kanata.
+  f1 (fork brdn f1 (fn))
+  f2 (fork brup f2 (fn))
+  f3 (fork mctl f3 (fn))
+  f4 (fork sls f4 (fn))
+  f5 (fork dtn f5 (fn))
+  f6 (fork dnd f6 (fn))
+  f7 (fork prev f7 (fn))
+  f8 (fork pp f8 (fn))
+  f9 (fork next f9 (fn))
+  f10 (fork mute f10 (fn))
+  f11 (fork vold f11 (fn))
+  f12 (fork volu f12 (fn))
 )
