@@ -7,4 +7,6 @@
     # Holding a letter key repeats it instead of opening the accent picker.
     ApplePressAndHoldEnabled = false;
   };
+
+  system.defaults.hitoolbox.AppleFnUsageType = "Do Nothing";
 }
