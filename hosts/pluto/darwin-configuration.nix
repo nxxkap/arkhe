@@ -12,6 +12,7 @@
     screenshot
     helix
     homebrew
+    macskk
     rex
     kanata
   ];

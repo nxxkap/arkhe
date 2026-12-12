@@ -21,3 +21,13 @@ The repository layout follows the [folder structure](https://numtide.github.io/b
 5. Allow kanata, which nix-darwin cannot do on its own.
    - System Settings > General > Login Items & Extensions > Extensions > `.Karabiner-VirtualHIDDevice-Manager`: turn on Driver Extension, then click Done. Keyboard Setup Assistant may open.
    - System Settings > Privacy & Security > Input Monitoring and Accessibility: allow `/Library/Application Support/Nix-Kanata/kanata`.
+
+6. Set up macSKK, which nix-darwin cannot do on its own.
+   - System Settings > Keyboard > Text Input > Input Sources > Edit…: add ひらがな and ABC from macSKK, and remove Japanese – Romaji.
+   - Switch to macSKK once, which creates its dictionary folder, then download a dictionary into it. The terminal may ask for access to data from other apps.
+
+     ```bash
+     curl -fL https://skk-dev.github.io/dict/SKK-JISYO.L.gz | gunzip > ~/Library/Containers/net.mtgto.inputmethod.macSKK/Data/Documents/Dictionaries/SKK-JISYO.L
+     ```
+
+   - Input menu > Preferences… > Dictionaries: turn on `SKK-JISYO.L`.
