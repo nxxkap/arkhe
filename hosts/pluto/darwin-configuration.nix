@@ -18,6 +18,7 @@
     proton-mail
     proton-pass
     proton-vpn
+    zen
   ];
 
   nixpkgs.hostPlatform = "aarch64-darwin";
