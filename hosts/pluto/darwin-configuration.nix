@@ -10,6 +10,7 @@
     dock
     finder
     screenshot
+    spotlight
     helix
     homebrew
     macskk
