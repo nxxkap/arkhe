@@ -22,6 +22,7 @@
     zen
     figma
     slack
+    spotify
   ];
 
   nixpkgs.hostPlatform = "aarch64-darwin";
